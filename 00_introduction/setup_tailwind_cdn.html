@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind CDN Setup</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom Config (Optional) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'farid-purple': '#9333ea',
+            'aurielle-lavender': '#c084fc',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+  
+  <div class="bg-white rounded-xl shadow-lg p-8 max-w-md">
+    <h1 class="text-4xl font-bold text-farid-purple mb-4">
+      Hello Tailwind! 🎨
+    </h1>
+    <p class="text-gray-600 mb-6">
+      Setup dengan CDN berhasil! Sekarang kamu bisa mulai styling.
+    </p>
+    
+    <div class="space-y-3">
+      <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition">
+        Primary Button
+      </button>
+      <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-lg transition">
+        Success Button
+      </button>
+      <button class="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-6 rounded-lg transition">
+        Danger Button
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
